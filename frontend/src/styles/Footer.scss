@@ -1,0 +1,41 @@
+.footer {
+  width: 100%;
+  margin-top: 80px;
+  padding: 40px 20px 25px;
+  background-color: #111;
+  color: #f1f1f1;
+}
+
+.footer-content {
+  max-width: 1600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.footer-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  color: #bdbdbd;
+}
+
+.footer-bottom {
+  margin-top: 15px;
+  font-size: 0.85rem;
+  color: #8f8f8f;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-separator {
+  font-size: 0.7rem;
+}
